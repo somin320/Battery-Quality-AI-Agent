@@ -1,0 +1,4 @@
+﻿customer,related_product,required_documents,main_requirements,agent_usage
+CellMaker-K,P-CAM-622,검사 성적서;LOT 추적표;CAPA 보고서,"D50, 탭밀도, pH, LiOH, Li2CO3 기준 준수",NCM622 기준 초과 시 CAPA 초안 생성
+PowerCell-A,P-CAM-811,검사 성적서;수분 검사표;금속 불순물 검사표;CAPA 보고서,"수분 ≤0.04%, D50 9~15μm, 금속 불순물 기준 준수",수분 초과/Fe·Cu·Zn 이상 시 원인 후보 분석
+GraphitePack-G,P-ANO-GR,검사 성적서;입도 분석표;용량 평가표,"D50 15~20μm, 비표면적 1.5~1.8m2/g, 용량 기준 준수",흑연 입도/용량 이상 시 원인 후보 분석

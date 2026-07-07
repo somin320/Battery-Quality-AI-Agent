@@ -1,0 +1,21 @@
+﻿product_code,quality_item,lower_limit,upper_limit,unit,basis,judgement_rule
+P-CAM-622,D50,11.0,15.0,μm,MSE NMC622 공개 스펙,11.0 이상 15.0 이하
+P-CAM-622,tap_density,2.1,,g/cm3,MSE NMC622 공개 스펙,2.1 이상
+P-CAM-622,pH,11.6,11.9,-,MSE NMC622 공개 스펙,11.6 이상 11.9 이하
+P-CAM-622,LiOH,,0.13,wt%,MSE NMC622 공개 스펙,0.13 이하
+P-CAM-622,Li2CO3,,0.12,wt%,MSE NMC622 공개 스펙,0.12 이하
+P-CAM-622,first_discharge_capacity,170,,mAh/g,MSE NMC622 공개 스펙,170 이상
+P-CAM-811,D10,5.0,,μm,MTI Korea NCM811 공개 스펙,5.0 이상
+P-CAM-811,D50,9.0,15.0,μm,MTI Korea NCM811 공개 스펙,9.0 이상 15.0 이하
+P-CAM-811,D90,,30.0,μm,MTI Korea NCM811 공개 스펙,30.0 미만
+P-CAM-811,tap_density,2.1,,g/cm3,MTI Korea NCM811 공개 스펙,2.1 초과
+P-CAM-811,pH,11.5,12.0,-,MTI Korea NCM811 공개 스펙,11.5 이상 12.0 이하
+P-CAM-811,moisture,,0.04,%,MTI Korea NCM811 공개 스펙,0.04 이하
+P-CAM-811,Fe,,0.005,wt%,MTI Korea NCM811 공개 스펙,0.0050 미만
+P-CAM-811,Cu,,0.002,wt%,MTI Korea NCM811 공개 스펙,0.0020 미만
+P-CAM-811,Zn,,0.02,wt%,MTI Korea NCM811 공개 스펙,0.0200 미만
+P-CAM-811,half_cell_discharge_capacity,210,,mAh/g,MTI Korea NCM811 공개 스펙,210 초과
+P-ANO-GR,D50,15.0,20.0,μm,NEI 천연 흑연 공개 스펙,15.0 이상 20.0 이하
+P-ANO-GR,specific_surface_area,1.5,1.8,m2/g,NEI 천연 흑연 공개 스펙,1.5 이상 1.8 이하
+P-ANO-GR,min_delithiation_capacity,340,,mAh/g,NEI 천연 흑연 공개 스펙,340 이상
+P-ANO-GR,test_capacity,370,,mAh/g,NEI 천연 흑연 공개 스펙,370 이상

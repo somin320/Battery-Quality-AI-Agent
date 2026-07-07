@@ -1,0 +1,4 @@
+﻿defect_id,defect_date,product_lot_id,product_code,process,defect_type,defect_qty,inspection_qty,defect_rate_pct,status
+DF-0001,2026-07-10,CAM811-20260709-008,P-CAM-811,품질 검사,수분 초과;잔류 리튬 증가,91,1000,10.79,CAPA 필요
+DF-0002,2026-07-12,ANO-GR-20260711-015,P-ANO-GR,품질 검사,흑연 입도/비표면적 이상,137,1000,10.44,CAPA 필요
+DF-0003,2026-07-13,CAM811-20260712-017,P-CAM-811,품질 검사,Fe/Cu 금속 불순물 기준 초과,139,1000,13.7,CAPA 필요

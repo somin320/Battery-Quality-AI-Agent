@@ -1,0 +1,4 @@
+﻿case_id,product_code,defect_type,similar_cause,temporary_action,corrective_action,preventive_action,effect
+CAPA-CASE-001,P-CAM-811,수분 초과,건조기 내부 습도 상승 및 드라이룸 습도 기준 초과,"의심 LOT 격리, 출하 보류, 수분 재검사","DRY-02 제습 라인 점검, 건조 시간 1시간 연장, DRY-WH-B 제습기 필터 교체","습도 알람 기준 강화, 작업 전 드라이룸 점검 체크리스트 의무화",후속 5개 LOT 수분 기준 만족
+CAPA-CASE-002,P-CAM-811,Fe/Cu 금속 불순물 기준 초과,원료 니켈 LOT 금속 불순물 상승 및 MD-01 감도 교정 지연,"관련 원료 LOT 사용 중지, 완제품 전수 금속검사","원료 공급사 성적서 재검증, MD-01 교정, 원료 입고 검사 기준 강화",조건부 승인 원료 사용 시 품질팀 승인 단계 추가,재검사 LOT 금속 불순물 정상화
+CAPA-CASE-003,P-ANO-GR,흑연 입도/비표면적 이상,MILL-01 RPM 과상승 및 분급 조건 이탈,"해당 LOT 출하 보류, 입도 재분석","분쇄 RPM 표준값 복귀, 분급 조건 재설정","MILL-01 레시피 변경 권한 제한, 변경 이력 자동 기록",D50 15~20μm 범위 회복
